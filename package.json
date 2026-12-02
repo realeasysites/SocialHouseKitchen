@@ -1,0 +1,14 @@
+{
+  "name": "social-house-kitchen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Social House Kitchen (Saco, Maine) website by Real Easy Sites",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "12.11.1",
+    "express": "^4.21.2",
+    "nodemailer": "^6.9.16"
+  }
+}

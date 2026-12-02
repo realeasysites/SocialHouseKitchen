@@ -1,0 +1,48 @@
+{
+  "name": "Social House Kitchen",
+  "tagline": "Eat, drink, and socialize!",
+  "phone": "(207) 494-7426",
+  "email": "socialhousekitch@gmail.com",
+  "street": "9 Beach Street",
+  "city": "Saco",
+  "region": "ME",
+  "zip": "04072",
+  "hours": {
+    "sunday": [
+      "8:00 AM",
+      "2:00 PM"
+    ],
+    "monday": [],
+    "tuesday": [
+      "7:00 AM",
+      "2:00 PM"
+    ],
+    "wednesday": [
+      "7:00 AM",
+      "2:00 PM"
+    ],
+    "thursday": [
+      "7:00 AM",
+      "2:00 PM"
+    ],
+    "friday": [
+      "7:00 AM",
+      "2:00 PM"
+    ],
+    "saturday": [
+      "8:00 AM",
+      "2:00 PM"
+    ]
+  },
+  "orderUrl": "https://order.toasttab.com/online/social-house-kitchen-9-beach-street",
+  "giftCardUrl": "https://order.toasttab.com/egiftcards/social-house-kitchen-9-beach-street",
+  "facebookUrl": "https://www.facebook.com/socialhousekitch",
+  "instagram": "socialhousekitch",
+  "announcement": "",
+  "announcementOn": false,
+  "closedToday": {
+    "on": false,
+    "message": "",
+    "date": ""
+  }
+}
